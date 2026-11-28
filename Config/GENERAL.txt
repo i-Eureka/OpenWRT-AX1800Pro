@@ -35,7 +35,11 @@ CONFIG_PACKAGE_luci-app-partexp=n
 CONFIG_PACKAGE_luci-app-netspeedtest=n
 CONFIG_PACKAGE_luci-app-router-tool=n
 CONFIG_PACKAGE_luci-app-router-tool=n
+# PPE QOS依赖
 CONFIG_PACKAGE_luci-app-qca-ppe-qos=n
+CONFIG_PACKAGE_luci-app-kmod-sched-mqprio=n
+CONFIG_PACKAGE_qca-ppe-qos=n
+
 
 
 #参数调整
